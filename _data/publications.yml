@@ -1,4 +1,19 @@
 main:
+  - title: "FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow"
+    authors: Byeongjun Park, Byung-Hoon Kim+, <strong>Hyungjin Chung</strong>+
+    conference_short: ICLR
+    conference: International Conference on Learning Representations, 2027.
+    pdf: https://arxiv.org/abs/2609.03563
+    page: https://byeongjun-park.github.io/FlashRender/
+    image: /assets/img/publications/2027/flashrender.jpg
+
+  - title: "VIGOR: Enhancing Reliability and Reasoning in Medical Report Generation through Reinforcement Learning"
+    authors: Sang-Jun Park, Jaegul Choo, <strong>Hyungjin Chung</strong>+, Byung-Hoon Kim+
+    conference_short: ICLR
+    conference: International Conference on Learning Representations, 2027.
+    pdf: https://openreview.net/forum?id=FB0LQKXNBI
+    image: /assets/img/publications/2027/vigor.jpg
+
   - title: "Align Your Query: Representation Alignment for Multimodality Medical Object Detection"
     authors: Ara Seo*, Bryan Sangwoo Kim*, <strong>Hyungjin Chung</strong>, Jong Chul Ye
     conference_short: WACV

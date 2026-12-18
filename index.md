@@ -11,13 +11,14 @@ I am looking for highly motivated students/researchers to join our group, both a
 ## News
 
 <ul id="news-list">
+  <li><b>[2026.12]</b> 2 papers (<a href="https://arxiv.org/abs/2609.03563">FlashRender</a>, <a href="https://openreview.net/forum?id=FB0LQKXNBI">VIGOR</a>) are accepted to ICLR 2027.</li>
   <li><b>[2026.11]</b> <a href="https://arxiv.org/abs/2510.09056">cLDM-PT</a> is accepted to NeuroImage.</li>
   <li><b>[2026.10]</b> <a href="https://arxiv.org/abs/2501.04284">ContextMRI</a> is accepted to Medical Image Analysis.</li>
   <li><b>[2026.10]</b> I was selected as a <a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9">World Top 2% Scientist 2026</a>, ranking <b>3rd in Korea</b> in both AI and ICT by citations to single- and first-authored papers.</li>
   <li><b>[2026.09]</b> 4 papers (<a href="https://arxiv.org/abs/2605.20624">AVIS</a>, <a href="https://arxiv.org/abs/2605.19804">StitchVM</a>, <a href="https://arxiv.org/abs/2606.17048">EPS</a> - main, <a href="https://arxiv.org/abs/2609.30952">MVVBench</a> - E&D) are accepted to NeurIPS 2026.</li>
   <li><b>[2026.09]</b> I am serving as an Area Chair for ICLR 2027.</li>
-  <li><b>[2026.06]</b> 2 papers (<a href="https://arxiv.org/abs/2512.05672">InverseCrafter</a>, ReDesign) are accepted to ECCV 2026.</li>
   <div id="more-news" style="display: none;">
+    <li><b>[2026.06]</b> 2 papers (<a href="https://arxiv.org/abs/2512.05672">InverseCrafter</a>, ReDesign) are accepted to ECCV 2026.</li>
     <li><b>[2026.05]</b> I was recognized as a Gold Reviewer for ICML 2026.</li>
     <li><b>[2026.05]</b> <a href="https://arxiv.org/abs/2411.17077">Contrastive CFG</a> is accepted to ICML 2026.</li>
     <li><b>[2026.04]</b> 2 papers (<a href="https://arxiv.org/abs/2511.19827">ReDirector</a> - main, <a href="https://arxiv.org/abs/2509.08016">VPS</a> - findings) are accepted to CVPR 2026.</li>
